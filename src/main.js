@@ -15,7 +15,7 @@ function initLoader() {
   let messageIndex = 0;
 
   let interval = setInterval(function () {
-    progress = Math.min(progress + 18 * Math.random() + 6, 100);
+    progress = Math.min(progress + 25 * Math.random() + 20, 100);
     progressBar.style.width = progress + "%";
 
     let currentMessage = Math.floor(progress / 100 * (messages.length - 1));
@@ -29,9 +29,9 @@ function initLoader() {
       progressText.textContent = messages[messages.length - 1];
       setTimeout(function () {
         container.classList.add("hidden");
-      }, 520);
+      }, 200);
     }
-  }, 80);
+  }, 60);
 }
 
 // Funzione per avviare il cursore personalizzato
@@ -205,12 +205,16 @@ function initModal() {
         visitLink.textContent = "↗ Visita il sito";
         actionsContainer.append(visitLink);
 
-        let sourceLink = document.createElement("a");
-        sourceLink.href = data.source || "#";
-        sourceLink.className = "btn-ghost modal-btn";
-        sourceLink.target = "_blank";
-        sourceLink.textContent = "⌥ Source";
-        actionsContainer.append(sourceLink);
+        // Il pulsante del codice compare solo se il progetto ha una repository vera
+        if (data.source && data.source !== "#") {
+          let sourceLink = document.createElement("a");
+          sourceLink.href = data.source;
+          sourceLink.className = "btn-ghost modal-btn";
+          sourceLink.target = "_blank";
+          sourceLink.rel = "noopener";
+          sourceLink.textContent = "⌥ Codice su GitHub";
+          actionsContainer.append(sourceLink);
+        }
 
         // Mostra modal
         document.getElementById("modal-container").scrollTop = 0;
