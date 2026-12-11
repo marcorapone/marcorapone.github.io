@@ -169,6 +169,18 @@ function initModal() {
         // Gestione tag
         let tagsContainer = document.getElementById("modal-tags");
         tagsContainer.innerHTML = "";
+        if (data.didactic === "true") {
+          let didacticTag = document.createElement("span");
+          didacticTag.className = "tag tag-didactic";
+          didacticTag.textContent = "Progetto didattico";
+          tagsContainer.append(didacticTag);
+        }
+        if (data.personal === "true") {
+          let personalTag = document.createElement("span");
+          personalTag.className = "tag tag-personal";
+          personalTag.textContent = "Progetto personale";
+          tagsContainer.append(personalTag);
+        }
         if (data.tags) {
           for (let tagText of data.tags.split(",").filter(Boolean)) {
             let tag = document.createElement("span");

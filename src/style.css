@@ -1339,6 +1339,28 @@ section {
   border: 1px solid rgba(124, 92, 252, 0.2);
 }
 
+/* Badge per i progetti a scopo didattico */
+.tag.tag-didactic {
+  background: rgba(34, 211, 238, 0.1);
+  color: #22d3ee;
+  border-color: rgba(34, 211, 238, 0.3);
+}
+
+/* Badge per i progetti personali */
+.tag.tag-personal {
+  background: rgba(250, 204, 21, 0.1);
+  color: #facc15;
+  border-color: rgba(250, 204, 21, 0.3);
+}
+
+.other-project-name .tag-didactic {
+  font-size: 0.62rem;
+  font-weight: 400;
+  padding: 0.15rem 0.5rem;
+  margin-left: 0.4rem;
+  vertical-align: middle;
+}
+
 .project-title {
   font-size: 1.15rem;
   font-weight: 700;
