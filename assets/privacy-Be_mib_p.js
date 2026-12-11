@@ -1,0 +1,1 @@
+import{t as e}from"./cookie-banner-B2DclcmN.js";window.addEventListener(`DOMContentLoaded`,function(){e(`privacy.html`)});
