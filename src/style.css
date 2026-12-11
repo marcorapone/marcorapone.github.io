@@ -1355,23 +1355,141 @@ section {
 .project-links,
 .projects-links {
   display: flex;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
 }
 
-.project-link,
+/* Pulsante principale: apre il sito/demo */
 .project-link {
   font-family: 'DM Mono', monospace;
   font-size: 0.78rem;
-  color: var(--accent);
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: #fff;
   text-decoration: none;
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
-  transition: color 0.2s;
+  gap: 0.45rem;
+  padding: 0.6rem 1.1rem;
+  background: linear-gradient(135deg, var(--accent), var(--cyan));
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s, border-color 0.2s;
 }
 
 .project-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(124, 92, 252, 0.35);
+}
+
+/* Pulsante secondario: codice su GitHub */
+.project-link.project-link-ghost {
+  background: transparent;
+  border-color: rgba(124, 92, 252, 0.5);
+  color: var(--text);
+}
+
+.project-link.project-link-ghost:hover {
+  border-color: var(--cyan);
+  background: rgba(34, 211, 238, 0.08);
+  box-shadow: none;
+}
+
+/* ALTRI PROGETTI: elenco compatto, meno in evidenza delle card */
+.other-projects {
+  margin-top: 4rem;
+}
+
+.other-projects-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.75rem;
+}
+
+.other-projects-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.other-projects-all {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
   color: var(--accent2);
+  text-decoration: none;
+}
+
+.other-projects-all:hover {
+  color: var(--cyan);
+}
+
+.other-projects-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.other-project {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.other-project-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.other-project-desc {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--muted);
+  opacity: 0.75;
+  line-height: 1.6;
+  margin-top: 0.3rem;
+}
+
+.other-project-tags {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--accent2);
+  margin-top: 0.4rem;
+}
+
+.other-project-links {
+  display: flex;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.other-project-links a {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--text);
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 1px solid rgba(124, 92, 252, 0.5);
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.other-project-links a:hover {
+  color: var(--cyan);
+  border-color: var(--cyan);
+}
+
+@media (max-width: 640px) {
+  .other-project {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
 }
 
 .tech-grid {
