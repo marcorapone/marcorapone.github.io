@@ -9,6 +9,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
+        privacy: resolve(import.meta.dirname, 'privacy.html'),
         // Quando aggiungi una nuova pagina (es. progetto-dyson.html) registrala qui:
         // dyson: resolve(import.meta.dirname, 'progetto-dyson.html'),
       }

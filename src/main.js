@@ -1,4 +1,7 @@
+import './fonts.js';
 import './style.css';
+import './cookie-banner.css';
+import { initCookieBanner } from './cookie-banner.js';
 
 // Funzione per avviare il loader di caricamento
 function initLoader() {
@@ -506,3 +509,6 @@ window.addEventListener("DOMContentLoaded", initMobileMenu);
 window.addEventListener("DOMContentLoaded", initScrollReveal);
 window.addEventListener("DOMContentLoaded", initScrollToTop);
 window.addEventListener("DOMContentLoaded", initTimeline);
+window.addEventListener("DOMContentLoaded", function () {
+  initCookieBanner("privacy.html");
+});

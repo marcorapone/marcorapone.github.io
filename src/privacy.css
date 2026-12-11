@@ -1,0 +1,119 @@
+/* Pagina Privacy & Cookie Policy: stessi colori e font del portfolio, senza effetti */
+:root {
+  --bg: #0a0a0f;
+  --border: #2a2a38;
+  --accent: #7c5cfc;
+  --accent2: #c084fc;
+  --cyan: #22d3ee;
+  --text: #e8e8f0;
+  --muted: #b8b8c8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Syne', sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: var(--accent2);
+}
+
+a:hover {
+  color: var(--cyan);
+}
+
+.pp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.pp-logo {
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.pp-back {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+
+.pp-main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 5rem;
+}
+
+.pp-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.8rem;
+  color: var(--accent2);
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0.5rem 0;
+}
+
+.pp-updated {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-bottom: 2.5rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 2.5rem 0 0.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 1.5rem 0 0.5rem;
+  color: var(--accent2);
+}
+
+p,
+li {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+.pp-footer {
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.pp-footer p {
+  font-size: 0.75rem;
+  margin: 0;
+}

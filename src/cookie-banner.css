@@ -1,0 +1,106 @@
+/* Nota privacy sotto il form e link nel footer (home) */
+.form-privacy-note {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem;
+  line-height: 1.6;
+  opacity: 0.7;
+  margin: 0;
+}
+
+.form-privacy-note a,
+.footer-privacy-link {
+  color: #c084fc;
+}
+
+.footer-privacy-link {
+  cursor: pointer;
+}
+
+/* Banner consenso cookie: usato sia dalla home sia dalla pagina privacy */
+.cookie-banner {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 9000;
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 2.5rem 1.1rem 1.25rem;
+  background: rgba(14, 14, 22, 0.96);
+  border: 1px solid rgba(124, 92, 252, 0.45);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  color: #e8e8f0;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.cookie-banner-hidden {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.cookie-banner-text {
+  margin: 0;
+  flex: 1;
+}
+
+.cookie-banner-text a {
+  color: #c084fc;
+}
+
+.cookie-banner-actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
+/* "Accetta" e "Rifiuta" hanno volutamente lo stesso identico aspetto */
+.cookie-banner-btn {
+  font-family: inherit;
+  font-size: 0.75rem;
+  color: #fff;
+  background: rgba(124, 92, 252, 0.25);
+  border: 1px solid #7c5cfc;
+  padding: 0.6rem 1.1rem;
+  min-width: 6.5rem;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.cookie-banner-btn:hover {
+  background: rgba(124, 92, 252, 0.45);
+  border-color: #22d3ee;
+}
+
+.cookie-banner-close {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.5rem;
+  background: none;
+  border: none;
+  color: #e8e8f0;
+  opacity: 0.7;
+  font-size: 0.9rem;
+  padding: 0.3rem;
+  cursor: pointer;
+}
+
+.cookie-banner-close:hover {
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .cookie-banner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cookie-banner-actions .cookie-banner-btn {
+    flex: 1;
+  }
+}
